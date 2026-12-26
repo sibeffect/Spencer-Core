@@ -1,22 +1,25 @@
+
 {
-    "name": ":vendor_slug/:package_slug",
-    "description": ":package_description",
+    "name": "sibeffect/spencer-core",
+    "description": "Core package for the Spencer ecosystem",
     "keywords": [
-        ":vendor_name",
+        "sibeffect",
         "laravel",
-        ":package_slug"
+        "spencer",
+        "core",
+        "framework"
     ],
-    "homepage": "https://github.com/:vendor_slug/:package_slug",
+    "homepage": "https://github.com/sibeffect/Spencer-Core",
     "license": "MIT",
     "authors": [
         {
-            "name": ":author_name",
-            "email": "author@domain.com",
+            "name": "Sibeffect",
+            "email": "sibeffect@gmail.com",
             "role": "Developer"
         }
     ],
     "require": {
-        "php": "^8.4",
+        "php": "^8.5",
         "spatie/laravel-package-tools": "^1.16",
         "illuminate/contracts": "^11.0||^12.0||^13.0"
     },
@@ -35,13 +38,13 @@
     },
     "autoload": {
         "psr-4": {
-            "VendorName\\Skeleton\\": "src/",
-            "VendorName\\Skeleton\\Database\\Factories\\": "database/factories/"
+            "Sibeffect\\SpencerCore\\": "src/",
+            "Sibeffect\\SpencerCore\\Database\\Factories\\": "database/factories/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "VendorName\\Skeleton\\Tests\\": "tests/",
+            "Sibeffect\\SpencerCore\\Tests\\": "tests/",
             "Workbench\\App\\": "workbench/app/"
         }
     },
@@ -63,10 +66,10 @@
     "extra": {
         "laravel": {
             "providers": [
-                "VendorName\\Skeleton\\SkeletonServiceProvider"
+                "Sibeffect\\SpencerCore\\SpencerCoreServiceProvider"
             ],
             "aliases": {
-                "Skeleton": "VendorName\\Skeleton\\Facades\\Skeleton"
+                "Spencer": "Sibeffect\\SpencerCore\\Facades\\Spencer"
             }
         }
     },
