@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace Sibeffect\SpencerCore\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class SpencerCoreCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'spencer-core';
 
     public $description = 'My command';
 

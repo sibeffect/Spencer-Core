@@ -1,5 +1,5 @@
 <?php
 
-namespace VendorName\Skeleton;
+namespace Sibeffect\SpencerCore;
 
-class Skeleton {}
+class SpencerCore {}

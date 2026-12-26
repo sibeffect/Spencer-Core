@@ -1,16 +1,17 @@
 <?php
 
-namespace VendorName\Skeleton\Facades;
+namespace Sibeffect\SpencerCore\Facades;
 
 use Illuminate\Support\Facades\Facade;
+use Sibeffect\SpencerCore\SpencerCore;
 
 /**
- * @see \VendorName\Skeleton\Skeleton
+ * @see SpencerCore
  */
-class Skeleton extends Facade
+class Spencer extends Facade
 {
     protected static function getFacadeAccessor(): string
     {
-        return \VendorName\Skeleton\Skeleton::class;
+        return SpencerCore::class;
     }
 }
