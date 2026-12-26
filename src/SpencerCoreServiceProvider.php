@@ -20,8 +20,10 @@ class SpencerCoreServiceProvider extends PackageServiceProvider
             ->name('spencer-core')
             ->hasConfigFile(['spencer-core', 'company'])
             ->hasViews()
-            ->hasMigration('create_spencer_core_table')
-            ->hasMigration('create_company_settings_table')
+            ->hasMigrations([
+                'create_spencer_core_table',
+                'create_company_settings_table',
+            ])
             ->hasCommand(SpencerCoreCommand::class);
     }
 

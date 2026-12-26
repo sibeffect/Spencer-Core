@@ -5,7 +5,7 @@ return [
     'legal_name' => null,
     'email' => env('COMPANY_EMAIL', 'contact@example.com'),
     'phone' => null,
-    'website' => null,
+    'website' => env('APP_URL', 'https://example.com'),
     'address' => null,
     'address_complement' => null,
     'postal_code' => null,
