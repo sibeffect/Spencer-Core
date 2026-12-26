@@ -3,6 +3,7 @@
 namespace Sibeffect\SpencerCore;
 
 use Sibeffect\SpencerCore\Commands\SpencerCoreCommand;
+use Sibeffect\SpencerCore\Settings\Services\CompanySettings;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
 
@@ -17,9 +18,15 @@ class SpencerCoreServiceProvider extends PackageServiceProvider
          */
         $package
             ->name('spencer-core')
-            ->hasConfigFile()
+            ->hasConfigFile(['spencer-core', 'company'])
             ->hasViews()
             ->hasMigration('create_spencer_core_table')
+            ->hasMigration('create_company_settings_table')
             ->hasCommand(SpencerCoreCommand::class);
+    }
+
+    public function packageRegistered(): void
+    {
+        $this->app->singleton(CompanySettings::class);
     }
 }
