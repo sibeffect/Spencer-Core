@@ -56,6 +56,22 @@ $spencerCore = new Sibeffect\SpencerCore\SpencerCore();
 echo $spencerCore->echoPhrase('Hello, Sibeffect!');
 ```
 
+### Contact form
+
+Configure the mailer in the `.env` of your project. Messages are sent from and to `MAIL_FROM_ADDRESS`, with the visitor's address as reply-to.
+
+Display the form in any Blade view:
+
+```blade
+<x-spencer-core::contact-form />
+```
+
+To customize the form (including the subject choices) and the email, publish the views to `resources/views/vendor/spencer-core`:
+
+```bash
+php artisan vendor:publish --tag="spencer-core-views"
+```
+
 ## Testing
 
 ```bash
