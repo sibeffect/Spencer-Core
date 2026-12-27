@@ -24,6 +24,7 @@ class SpencerCoreServiceProvider extends PackageServiceProvider
             ->hasMigrations([
                 'create_spencer_core_table',
                 'create_company_settings_table',
+                'add_legal_name_and_address_complement_to_company_settings_table',
             ])
             ->hasCommand(SpencerCoreCommand::class);
     }
