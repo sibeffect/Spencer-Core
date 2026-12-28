@@ -6,6 +6,7 @@ use Sibeffect\SpencerCore\Settings\Services\CompanySettings;
 
 beforeEach(function () {
     (include __DIR__.'/../../database/migrations/create_company_settings_table.php.stub')->up();
+    (include __DIR__.'/../../database/migrations/add_legal_name_and_address_complement_to_company_settings_table.php.stub')->up();
 
     $this->settings = app(CompanySettings::class);
 });
@@ -37,6 +38,12 @@ it('updates several values', function () {
     $this->settings->update(['name' => 'Sibeffect', 'city' => 'Baie-Mahault']);
 
     $this->assertDatabaseHas('company_settings', ['name' => 'Sibeffect', 'city' => 'Baie-Mahault']);
+});
+
+it('stores the legal name and the address complement', function () {
+    $this->settings->update(['legal_name' => 'Sibeffect SAS', 'address_complement' => 'Bâtiment B']);
+
+    $this->assertDatabaseHas('company_settings', ['legal_name' => 'Sibeffect SAS', 'address_complement' => 'Bâtiment B']);
 });
 
 it('returns the default for null and unknown values', function () {

@@ -13,10 +13,12 @@ class CompanySetting extends Model
      */
     protected $fillable = [
         'name',
+        'legal_name',
         'email',
         'phone',
         'website',
         'address',
+        'address_complement',
         'postal_code',
         'city',
         'country',
